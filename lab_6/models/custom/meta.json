@@ -1,0 +1,36 @@
+{
+  "trained_at_seconds": 13.63,
+  "nlu_examples": 201,
+  "kb": {
+    "documents": 34,
+    "sentences": 137,
+    "social": 34,
+    "vocabulary": 1078,
+    "tasks": {
+      "denoising": 13,
+      "general": 9,
+      "interpolation": 12
+    },
+    "sources": {
+      "builtin": 28,
+      "custom": 6
+    }
+  },
+  "generator": {
+    "corpus_sentences": 157,
+    "vocabulary": 1023,
+    "pairs": 185,
+    "lm_loss": 2.4333,
+    "lm_ppl": 11.396,
+    "seq_loss": 0.0524,
+    "train_seconds": 6.79,
+    "seed": 42
+  },
+  "analyzers": [
+    "nb",
+    "lsa",
+    "doc2vec",
+    "cnn",
+    "gru"
+  ]
+}

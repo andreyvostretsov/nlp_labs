@@ -1,0 +1,46 @@
+{"text": "доброго времени суток", "intent": "greeting", "slots": {}}
+{"text": "можно задать вопрос", "intent": "greeting", "slots": {}}
+{"text": "всего хорошего", "intent": "goodbye", "slots": {}}
+{"text": "спасибо за разъяснения, до связи", "intent": "goodbye", "slots": {}}
+{"text": "выручил, признателен", "intent": "thanks", "slots": {}}
+{"text": "то, что искал, спасибо", "intent": "thanks", "slots": {}}
+{"text": "какие задачи решаешь", "intent": "capabilities", "slots": {}}
+{"text": "что входит в твою компетенцию", "intent": "capabilities", "slots": {}}
+{"text": "запись сильно шумит, как быть", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "хочу убрать некоррелированные помехи", "intent": "denoising", "slots": {"task": "denoising", "noise": "random"}}
+{"text": "как избавиться от регулярных помех", "intent": "denoising", "slots": {"task": "denoising", "noise": "coherent"}}
+{"text": "что делает предсказание вдоль частот", "intent": "denoising", "slots": {"task": "denoising", "method": "fx"}}
+{"text": "чем хорош U-Net для очистки записи", "intent": "denoising", "slots": {"task": "denoising", "method": "unet"}}
+{"text": "в разрезе не хватает части трасс", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "как достроить пропущенное", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "объясни восстановление по низкоранговой матрице", "intent": "interpolation", "slots": {"task": "interpolation", "method": "mssa"}}
+{"text": "что даёт разреженное преобразование с ограничениями", "intent": "interpolation", "slots": {"task": "interpolation", "method": "pocs"}}
+{"text": "как заполнить куб целиком", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "что взять, если пропуски идут подряд", "intent": "recommend", "slots": {"task": "interpolation", "gap": "wide"}}
+{"text": "подскажи, чем очистить запись от помех", "intent": "recommend", "slots": {"task": "denoising"}}
+{"text": "что посоветуешь для одиночной дырки", "intent": "recommend", "slots": {"task": "interpolation", "gap": "narrow"}}
+{"text": "в чём преимущество обучения перед аналитикой", "intent": "compare", "slots": {}}
+{"text": "почему сложная модель не всегда лучше простой", "intent": "compare", "slots": {}}
+{"text": "объясни смысл отношения сигнал шум", "intent": "metric", "slots": {"metric": "snr"}}
+{"text": "как считается ошибка в области дырки", "intent": "metric", "slots": {"metric": "rmse"}}
+{"text": "что означает структурное сходство", "intent": "metric", "slots": {"metric": "ssim"}}
+{"text": "как проверить, что восстановленная трасса не оторвана от соседей", "intent": "metric", "slots": {"metric": "edge"}}
+{"text": "насколько восстановление совпало с эталоном", "intent": "metric", "slots": {"metric": "fidelity"}}
+{"text": "хочу увидеть работу на практике", "intent": "demo", "slots": {}}
+{"text": "можешь посчитать пример", "intent": "demo", "slots": {}}
+{"text": "откуда брать эталон для обучения", "intent": "data", "slots": {}}
+{"text": "как хранить координаты расстановки", "intent": "data", "slots": {}}
+{"text": "какие ограничения у ассистента", "intent": "limitations", "slots": {}}
+{"text": "обрабатываешь ли ты полевые файлы", "intent": "limitations", "slots": {}}
+{"text": "как подключить мой архив отчётов", "intent": "custom", "slots": {}}
+{"text": "можно ли обучить тебя на моих примерах", "intent": "custom", "slots": {}}
+{"text": "где взять разметку для новых вопросов", "intent": "custom", "slots": {}}
+{"text": "спасибо, дальше сам", "intent": "goodbye", "slots": {}}
+{"text": "как убрать помеху от источника", "intent": "denoising", "slots": {"task": "denoising", "noise": "coherent"}}
+{"text": "что делать с выбросами в трассе", "intent": "denoising", "slots": {"task": "denoising", "noise": "spike"}}
+{"text": "нужно восстановить регулярную сеть трасс", "intent": "interpolation", "slots": {"task": "interpolation", "gap": "regular"}}
+{"text": "сравни восстановление с нулевым заполнением", "intent": "compare", "slots": {"method": "linear"}}
+{"text": "какой подход даст лучшую сшивку", "intent": "recommend", "slots": {}}
+{"text": "что показывает метрика верности", "intent": "metric", "slots": {"metric": "fidelity"}}
+{"text": "запусти расчёт на модельном разрезе", "intent": "demo", "slots": {}}
+{"text": "как быть с пропусками на краю куба", "intent": "interpolation", "slots": {"task": "interpolation"}}

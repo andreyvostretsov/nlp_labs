@@ -1,0 +1,13 @@
+{"query": "что такое nrms", "intent": "metric", "keywords": ["nrms", "повторяем", "разност"], "expected_ids": ["c4d_nrms"]}
+{"query": "как оценить повторяемость повторных съёмок", "intent": "metric", "keywords": ["nrms", "повторяем", "съёмк"], "expected_ids": ["c4d_nrms"]}
+{"query": "как убрать помеху от волнения", "intent": "denoising", "keywords": ["волнен", "помех", "морск"], "expected_ids": ["c4d_ocean"]}
+{"query": "чем отличаются донные узлы obn", "intent": "data", "keywords": ["obn", "узл", "геометр"], "expected_ids": ["c4d_ocean"]}
+{"query": "как свести базовую и мониторную съёмку на общую сетку", "intent": "interpolation", "keywords": ["съёмк", "сетк", "интерполяц"], "expected_ids": ["c4d_interp"]}
+{"query": "почему нельзя интерполировать съёмки независимо", "intent": "interpolation", "keywords": ["независим", "артефакт", "разност"], "expected_ids": ["c4d_interp"]}
+{"query": "как сохранить повторяемость при шумоподавлении", "intent": "denoising", "keywords": ["повторяем", "шумоподавл", "съёмк"], "expected_ids": ["c4d_denoise"]}
+{"query": "какой порядок обработки повторных наблюдений", "intent": "data", "keywords": ["геометр", "шум", "интерполяц"], "expected_ids": ["c4d_workflow"]}
+{"query": "какие метрики важны для 4d", "intent": "metric", "keywords": ["nrms", "повторяем"], "expected_ids": ["c4d_intro", "c4d_nrms"]}
+{"query": "что показывает разность базовой и мониторной записи", "intent": "capabilities", "keywords": ["разност", "динамик", "флюид"], "expected_ids": ["c4d_intro"]}
+{"query": "что выбрать для морской съёмки с повторными наблюдениями", "intent": "recommend", "keywords": ["obn", "повторяем", "геометр"], "expected_ids": ["c4d_ocean", "c4d_workflow"]}
+{"query": "какие ограничения у интерполяции в 4D", "intent": "limitations", "keywords": ["независим", "артефакт", "сетк"], "expected_ids": ["c4d_interp"]}
+{"query": "сравни 4D и обычную интерполяцию", "intent": "compare", "keywords": ["4d", "съёмк", "разност"], "expected_ids": ["c4d_interp"]}

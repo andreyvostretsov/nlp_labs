@@ -1,0 +1,185 @@
+{"text": "привет", "intent": "greeting", "slots": {}}
+{"text": "здравствуйте", "intent": "greeting", "slots": {}}
+{"text": "добрый день", "intent": "greeting", "slots": {}}
+{"text": "доброе утро", "intent": "greeting", "slots": {}}
+{"text": "приветствую", "intent": "greeting", "slots": {}}
+{"text": "здравствуй", "intent": "greeting", "slots": {}}
+{"text": "добрый вечер", "intent": "greeting", "slots": {}}
+{"text": "ну что, начнём", "intent": "greeting", "slots": {}}
+{"text": "ты на связи", "intent": "greeting", "slots": {}}
+{"text": "хай", "intent": "greeting", "slots": {}}
+{"text": "пока", "intent": "goodbye", "slots": {}}
+{"text": "до свидания", "intent": "goodbye", "slots": {}}
+{"text": "всё, закончили", "intent": "goodbye", "slots": {}}
+{"text": "до встречи", "intent": "goodbye", "slots": {}}
+{"text": "спасибо, больше вопросов нет", "intent": "goodbye", "slots": {}}
+{"text": "мне пора", "intent": "goodbye", "slots": {}}
+{"text": "отключаюсь", "intent": "goodbye", "slots": {}}
+{"text": "хорошего дня", "intent": "goodbye", "slots": {}}
+{"text": "спасибо", "intent": "thanks", "slots": {}}
+{"text": "благодарю", "intent": "thanks", "slots": {}}
+{"text": "спасибо большое", "intent": "thanks", "slots": {}}
+{"text": "очень помог", "intent": "thanks", "slots": {}}
+{"text": "полезно, спасибо", "intent": "thanks", "slots": {}}
+{"text": "то что нужно, благодарю", "intent": "thanks", "slots": {}}
+{"text": "класс, спасибо", "intent": "thanks", "slots": {}}
+{"text": "признателен за помощь", "intent": "thanks", "slots": {}}
+{"text": "что ты умеешь", "intent": "capabilities", "slots": {}}
+{"text": "чем можешь помочь", "intent": "capabilities", "slots": {}}
+{"text": "какие у тебя функции", "intent": "capabilities", "slots": {}}
+{"text": "что ты знаешь", "intent": "capabilities", "slots": {}}
+{"text": "расскажи о своих возможностях", "intent": "capabilities", "slots": {}}
+{"text": "на что ты способен", "intent": "capabilities", "slots": {}}
+{"text": "чем ты полезен", "intent": "capabilities", "slots": {}}
+{"text": "какие темы покрываешь", "intent": "capabilities", "slots": {}}
+{"text": "что можно у тебя спросить", "intent": "capabilities", "slots": {}}
+{"text": "твои навыки", "intent": "capabilities", "slots": {}}
+{"text": "как убрать шум из сейсмики", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "методы подавления случайного шума", "intent": "denoising", "slots": {"task": "denoising", "noise": "random"}}
+{"text": "что делать с когерентным шумом", "intent": "denoising", "slots": {"task": "denoising", "noise": "coherent"}}
+{"text": "расскажи про шумоподавление", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "как очистить сейсмограмму", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "как работает f-x деконволюция", "intent": "denoising", "slots": {"task": "denoising", "method": "fx"}}
+{"text": "что даёт медианный фильтр", "intent": "denoising", "slots": {"task": "denoising", "method": "median"}}
+{"text": "как устроен sfm денойзер", "intent": "denoising", "slots": {"task": "denoising", "method": "sfm"}}
+{"text": "денойзер на трансформере", "intent": "denoising", "slots": {"task": "denoising", "method": "sfm"}}
+{"text": "unet для подавления шума", "intent": "denoising", "slots": {"task": "denoising", "method": "unet"}}
+{"text": "как убрать импульсные выбросы", "intent": "denoising", "slots": {"task": "denoising", "noise": "spike"}}
+{"text": "подавить кратные волны", "intent": "denoising", "slots": {"task": "denoising", "noise": "coherent"}}
+{"text": "случайный шум мешает читать разрез", "intent": "denoising", "slots": {"task": "denoising", "noise": "random"}}
+{"text": "как подготовить пары чистый и зашумлённый", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "какой денойзер выбрать", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "чем подавить шум без обучения", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "как восстановить пропущенные трассы", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "интерполяция сейсмических данных", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "в разрезе пропущены трассы", "intent": "interpolation", "slots": {"task": "interpolation", "gap": "narrow"}}
+{"text": "что делать с дырами в кубе", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "как заполнить пропуск", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "расскажи про mssa", "intent": "interpolation", "slots": {"task": "interpolation", "method": "mssa"}}
+{"text": "pocs с radon", "intent": "interpolation", "slots": {"task": "interpolation", "method": "pocs"}}
+{"text": "curvelet интерполяция", "intent": "interpolation", "slots": {"task": "interpolation", "method": "curvelet"}}
+{"text": "f-x предсказание пропусков", "intent": "interpolation", "slots": {"task": "interpolation", "method": "fx"}}
+{"text": "латентная диффузия для пропусков", "intent": "interpolation", "slots": {"task": "interpolation", "method": "ldm"}}
+{"text": "трёхмерная интерполяция куба", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "линейная интерполяция трасс", "intent": "interpolation", "slots": {"task": "interpolation", "method": "linear"}}
+{"text": "нулевое заполнение пропусков", "intent": "interpolation", "slots": {"task": "interpolation", "method": "linear"}}
+{"text": "warm start для диффузии", "intent": "interpolation", "slots": {"task": "interpolation", "method": "ldm"}}
+{"text": "пропущены трассы в cross spread", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "как интерполировать разрез", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "что выбрать для интерполяции", "intent": "recommend", "slots": {"task": "interpolation"}}
+{"text": "какой метод лучше", "intent": "recommend", "slots": {}}
+{"text": "посоветуй метод", "intent": "recommend", "slots": {}}
+{"text": "чем убрать шум", "intent": "recommend", "slots": {"task": "denoising"}}
+{"text": "что использовать при узких пропусках", "intent": "recommend", "slots": {"task": "interpolation", "gap": "narrow"}}
+{"text": "лучший подход для широких дыр", "intent": "recommend", "slots": {"task": "interpolation", "gap": "wide"}}
+{"text": "что делать если пропуски регулярные", "intent": "recommend", "slots": {"task": "interpolation", "gap": "regular"}}
+{"text": "какой денойзер для слабых событий", "intent": "recommend", "slots": {"task": "denoising"}}
+{"text": "что выбрать для трёхмерных данных", "intent": "recommend", "slots": {"task": "interpolation"}}
+{"text": "метод для случайного шума", "intent": "recommend", "slots": {"task": "denoising", "noise": "random"}}
+{"text": "метод для когерентного шума", "intent": "recommend", "slots": {"task": "denoising", "noise": "coherent"}}
+{"text": "что взять для одиночных трасс", "intent": "recommend", "slots": {"task": "interpolation", "gap": "narrow"}}
+{"text": "подбери метод под мою задачу", "intent": "recommend", "slots": {}}
+{"text": "что эффективнее на практике", "intent": "recommend", "slots": {}}
+{"text": "с чего начать обработку", "intent": "recommend", "slots": {}}
+{"text": "какой алгоритм порекомендуешь", "intent": "recommend", "slots": {}}
+{"text": "сравни классику и нейросети", "intent": "compare", "slots": {}}
+{"text": "чем mssa лучше linear", "intent": "compare", "slots": {"task": "interpolation", "method": "mssa"}}
+{"text": "что точнее ldm или pocs", "intent": "compare", "slots": {"task": "interpolation", "method": "ldm"}}
+{"text": "классические методы против нейросетевых", "intent": "compare", "slots": {}}
+{"text": "минусы диффузии", "intent": "compare", "slots": {"method": "ldm"}}
+{"text": "плюсы unet", "intent": "compare", "slots": {"method": "unet"}}
+{"text": "сравнение f-x и mssa", "intent": "compare", "slots": {"method": "fx"}}
+{"text": "почему нейросеть проигрывает линейной интерполяции", "intent": "compare", "slots": {"method": "linear"}}
+{"text": "в чём разница подходов", "intent": "compare", "slots": {}}
+{"text": "что надёжнее", "intent": "compare", "slots": {}}
+{"text": "дорого ли обучать нейросеть", "intent": "compare", "slots": {}}
+{"text": "интерпретируемость методов", "intent": "compare", "slots": {}}
+{"text": "что такое snr", "intent": "metric", "slots": {"metric": "snr"}}
+{"text": "как считается rmse", "intent": "metric", "slots": {"metric": "rmse"}}
+{"text": "что показывает ssim", "intent": "metric", "slots": {"metric": "ssim"}}
+{"text": "объясни edge_r", "intent": "metric", "slots": {"metric": "edge"}}
+{"text": "что такое fidelity", "intent": "metric", "slots": {"metric": "fidelity"}}
+{"text": "какие метрики использовать", "intent": "metric", "slots": {}}
+{"text": "как измерить качество обработки", "intent": "metric", "slots": {}}
+{"text": "что значит корреляция сшивки", "intent": "metric", "slots": {"metric": "edge"}}
+{"text": "в каких единицах rmse", "intent": "metric", "slots": {"metric": "rmse"}}
+{"text": "как оценить восстановление", "intent": "metric", "slots": {}}
+{"text": "что лучше mse или ssim", "intent": "metric", "slots": {"metric": "ssim"}}
+{"text": "как понять что метод работает", "intent": "metric", "slots": {}}
+{"text": "покажи пример", "intent": "demo", "slots": {}}
+{"text": "запусти демо", "intent": "demo", "slots": {}}
+{"text": "продемонстрируй работу", "intent": "demo", "slots": {}}
+{"text": "хочу посмотреть", "intent": "demo", "slots": {}}
+{"text": "покажи на синтетике", "intent": "demo", "slots": {}}
+{"text": "сделай эксперимент", "intent": "demo", "slots": {}}
+{"text": "выполни демонстрацию", "intent": "demo", "slots": {}}
+{"text": "покажи цифры", "intent": "demo", "slots": {}}
+{"text": "давай проверим", "intent": "demo", "slots": {}}
+{"text": "запусти тест", "intent": "demo", "slots": {}}
+{"text": "пример работы", "intent": "demo", "slots": {}}
+{"text": "покажи как это работает", "intent": "demo", "slots": {}}
+{"text": "как подготовить данные", "intent": "data", "slots": {}}
+{"text": "у меня свои сейсмические данные", "intent": "data", "slots": {}}
+{"text": "как нормировать амплитуды", "intent": "data", "slots": {}}
+{"text": "что делать с геометрией", "intent": "data", "slots": {}}
+{"text": "какие пары нужны для обучения", "intent": "data", "slots": {}}
+{"text": "как нарезать патчи", "intent": "data", "slots": {}}
+{"text": "подготовка датасета", "intent": "data", "slots": {}}
+{"text": "аугментация сейсмических патчей", "intent": "data", "slots": {}}
+{"text": "сколько данных нужно", "intent": "data", "slots": {}}
+{"text": "как проверить геометрию", "intent": "data", "slots": {}}
+{"text": "что такое cross spread", "intent": "data", "slots": {}}
+{"text": "зачем стандартизация", "intent": "data", "slots": {}}
+{"text": "что ты не умеешь", "intent": "limitations", "slots": {}}
+{"text": "какие у тебя ограничения", "intent": "limitations", "slots": {}}
+{"text": "на чём метод не работает", "intent": "limitations", "slots": {}}
+{"text": "когда метод ломается", "intent": "limitations", "slots": {}}
+{"text": "почему узкие пропуски не восстанавливаются", "intent": "limitations", "slots": {"gap": "narrow"}}
+{"text": "минусы подхода", "intent": "limitations", "slots": {}}
+{"text": "что не поддерживается", "intent": "limitations", "slots": {}}
+{"text": "где ты можешь ошибиться", "intent": "limitations", "slots": {}}
+{"text": "чего ждать не стоит", "intent": "limitations", "slots": {}}
+{"text": "границы применимости", "intent": "limitations", "slots": {}}
+{"text": "как обучить на моих данных", "intent": "custom", "slots": {}}
+{"text": "добавить свои документы", "intent": "custom", "slots": {}}
+{"text": "адаптировать под мой проект", "intent": "custom", "slots": {}}
+{"text": "хочу свой корпус знаний", "intent": "custom", "slots": {}}
+{"text": "как расширить знания", "intent": "custom", "slots": {}}
+{"text": "подключить пользовательские данные", "intent": "custom", "slots": {}}
+{"text": "можно дообучить модель", "intent": "custom", "slots": {}}
+{"text": "как настроить под мою задачу", "intent": "custom", "slots": {}}
+{"text": "свои примеры вопросов", "intent": "custom", "slots": {}}
+{"text": "как добавить новую тему", "intent": "custom", "slots": {}}
+{"text": "можно задать тебе вопрос", "intent": "greeting", "slots": {}}
+{"text": "до связи", "intent": "goodbye", "slots": {}}
+{"text": "какие задачи ты решаешь", "intent": "capabilities", "slots": {}}
+{"text": "твоя компетенция", "intent": "capabilities", "slots": {}}
+{"text": "что ты можешь делать", "intent": "capabilities", "slots": {}}
+{"text": "как избавиться от помех", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "запись шумит", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "предсказание вдоль частот", "intent": "denoising", "slots": {"task": "denoising", "method": "fx"}}
+{"text": "u-net для очистки записи", "intent": "denoising", "slots": {"task": "denoising", "method": "unet"}}
+{"text": "некоррелированные помехи в трассах", "intent": "denoising", "slots": {"task": "denoising", "noise": "random"}}
+{"text": "низкоранговая матрица и пропуски", "intent": "interpolation", "slots": {"task": "interpolation", "method": "mssa"}}
+{"text": "разреженное преобразование с ограничениями", "intent": "interpolation", "slots": {"task": "interpolation", "method": "pocs"}}
+{"text": "пропуски идут подряд", "intent": "interpolation", "slots": {"task": "interpolation", "gap": "wide"}}
+{"text": "достроить трассы на краю", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "где брать эталон", "intent": "data", "slots": {}}
+{"text": "как хранить координаты расстановки", "intent": "data", "slots": {}}
+{"text": "эталон для обучения денойзера", "intent": "data", "slots": {}}
+{"text": "структурное сходство разрезов", "intent": "metric", "slots": {"metric": "ssim"}}
+{"text": "смысл отношения сигнал шум", "intent": "metric", "slots": {"metric": "snr"}}
+{"text": "метрика верности эталону", "intent": "metric", "slots": {"metric": "fidelity"}}
+{"text": "трасса оторвана от соседей", "intent": "metric", "slots": {"metric": "edge"}}
+{"text": "в чём преимущество обучения", "intent": "compare", "slots": {}}
+{"text": "сложная модель не всегда лучше простой", "intent": "compare", "slots": {}}
+{"text": "посчитать пример на модельных данных", "intent": "demo", "slots": {}}
+{"text": "показать работу на практике", "intent": "demo", "slots": {}}
+{"text": "обрабатываешь полевые файлы", "intent": "limitations", "slots": {}}
+{"text": "какие файлы поддерживаются", "intent": "limitations", "slots": {}}
+{"text": "подключить архив отчётов", "intent": "custom", "slots": {}}
+{"text": "обучить на моих примерах", "intent": "custom", "slots": {}}
+{"text": "добавить свою тему", "intent": "custom", "slots": {}}
+{"text": "как убрать случайный шум", "intent": "denoising", "slots": {"task": "denoising", "noise": "random"}}
+{"text": "убрать случайный шум из записи", "intent": "denoising", "slots": {"task": "denoising", "noise": "random"}}
+{"text": "как избавиться от случайного шума", "intent": "denoising", "slots": {"task": "denoising", "noise": "random"}}

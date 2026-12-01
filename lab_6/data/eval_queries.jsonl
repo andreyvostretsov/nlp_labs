@@ -1,0 +1,25 @@
+{"query": "как убрать случайный шум из записи", "intent": "denoising", "keywords": ["шум", "подавл", "запис"], "expected_ids": ["dn_noise", "dn_sfm"]}
+{"query": "что делать с когерентным шумом", "intent": "denoising", "keywords": ["когерент", "шум", "метод"], "expected_ids": ["dn_noise"]}
+{"query": "как работает f-x деконволюция", "intent": "denoising", "keywords": ["f-x", "деконволюц", "частот"], "expected_ids": ["dn_fx"]}
+{"query": "что даёт медианный фильтр", "intent": "denoising", "keywords": ["медиан", "фильтр", "выброс"], "expected_ids": ["dn_median"]}
+{"query": "как устроен денойзер на предобученном энкодере", "intent": "denoising", "keywords": ["энкодер", "sfm", "денойзер"], "expected_ids": ["dn_sfm"]}
+{"query": "чем хорош свёрточный U-Net", "intent": "denoising", "keywords": ["unet", "свёрточ", "сеть"], "expected_ids": ["dn_unet"]}
+{"query": "как подготовить пары чистый зашумлённый", "intent": "denoising", "keywords": ["пар", "чист", "зашумл"], "expected_ids": ["dn_data"]}
+{"query": "как восстановить пропущенные трассы", "intent": "interpolation", "keywords": ["пропуск", "трасс", "восстанов"], "expected_ids": ["in_problem"]}
+{"query": "почему узкие пропуски плохо восстанавливаются", "intent": "limitations", "keywords": ["узк", "пропуск", "латент"], "expected_ids": ["in_narrow"]}
+{"query": "что такое mssa и cadzow", "intent": "interpolation", "keywords": ["mssa", "cadzow", "ранг"], "expected_ids": ["in_mssa"]}
+{"query": "pocs с параболическим radon", "intent": "interpolation", "keywords": ["pocs", "radon", "curvelet"], "expected_ids": ["in_pocs"]}
+{"query": "линейная интерполяция пропусков", "intent": "interpolation", "keywords": ["линейн", "интерполяц", "пропуск"], "expected_ids": ["in_linear"]}
+{"query": "зачем нужен warm start для диффузии", "intent": "interpolation", "keywords": ["warm", "диффуз", "начальн"], "expected_ids": ["in_warm"]}
+{"query": "как интерполировать трёхмерный куб", "intent": "interpolation", "keywords": ["трёхмерн", "куб", "интерполяц"], "expected_ids": ["in_3d"]}
+{"query": "что такое snr", "intent": "metric", "keywords": ["snr", "децибел", "отношен"], "expected_ids": ["gen_metric_defs"]}
+{"query": "что показывает edge_r", "intent": "metric", "keywords": ["edge", "сшивк", "сосед"], "expected_ids": ["in_metrics"]}
+{"query": "как измерить качество шумоподавления", "intent": "metric", "keywords": ["mse", "ssim", "качеств"], "expected_ids": ["dn_metrics"]}
+{"query": "сравни классические и нейросетевые методы", "intent": "compare", "keywords": ["классическ", "нейросет", "интерпрет"], "expected_ids": ["gen_compare"]}
+{"query": "какой метод выбрать для узких пропусков", "intent": "recommend", "keywords": ["узк", "пропуск", "метод"], "expected_ids": ["in_narrow", "in_linear"]}
+{"query": "что не умеет ассистент", "intent": "limitations", "keywords": ["ограничен", "segy", "корпус"], "expected_ids": ["gen_limits"]}
+{"query": "как адаптировать ассистент под свои данные", "intent": "custom", "keywords": ["jsonl", "корпус", "переобуч"], "expected_ids": ["gen_custom"]}
+{"query": "покажи демонстрацию на синтетике", "intent": "demo", "keywords": ["демонстрац", "синтет", "snr"], "expected_ids": ["gen_howto"]}
+{"query": "как проверить геометрию расстановки", "intent": "data", "keywords": ["геометр", "расстановк", "координат"], "expected_ids": ["in_geom"]}
+{"query": "почему нейросеть проигрывает линейной интерполяции", "intent": "compare", "keywords": ["линейн", "нейросет", "пропуск"], "expected_ids": ["in_narrow", "in_linear"]}
+{"query": "что делать с когерентными помехами", "intent": "denoising", "keywords": ["когерент", "помех", "метод"], "expected_ids": ["dn_noise"]}

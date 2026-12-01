@@ -1,0 +1,16 @@
+{"text": "что такое nrms", "intent": "metric", "slots": {"metric": "nrms"}}
+{"text": "как оценить повторяемость съёмок", "intent": "metric", "slots": {"metric": "nrms"}}
+{"text": "чем отличается 4d от обычной интерполяции", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "как убрать влияние волнения", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "что делать с разной геометрией базовой и мониторной съёмки", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "зачем нужны донные узлы obn", "intent": "data", "slots": {}}
+{"text": "как согласовать шумоподавление двух съёмок", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "почему нельзя интерполировать съёмки независимо", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "какой порядок обработки повторных наблюдений", "intent": "data", "slots": {}}
+{"text": "как сохранить динамику при подавлении шума", "intent": "recommend", "slots": {"task": "denoising"}}
+{"text": "что показывает разность базовой и мониторной записи", "intent": "capabilities", "slots": {}}
+{"text": "можно добавить корпус по морской сейсмике", "intent": "custom", "slots": {}}
+{"text": "какие метрики важны для 4d", "intent": "metric", "slots": {}}
+{"text": "волнение портит запись на донных узлах", "intent": "denoising", "slots": {"task": "denoising"}}
+{"text": "как свести две съёмки на общую сетку", "intent": "interpolation", "slots": {"task": "interpolation"}}
+{"text": "насколько повторяемы морские наблюдения", "intent": "metric", "slots": {"metric": "nrms"}}
